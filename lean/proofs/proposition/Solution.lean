@@ -7,8 +7,6 @@ open Polynomial
 open scoped Nat
 open D5.S3.Analytic.ChammamCauchyPositivity
 
-noncomputable section
-
 theorem wishpool_solution : wishpool_target_prop := by
   let w := D5.S3.Analytic.ChammamHermiteIndex.hermiteFunctional
   obtain ⟨hEven, hOdd, hIp, hJ, hStrict⟩ :=
@@ -59,5 +57,3 @@ theorem wishpool_solution : wishpool_target_prop := by
     unfold ChammamHermiteIndexTarget.positivityIndex J
     rw [hPos]
   exact ⟨hIndex.trans hJ, hPos.trans hIp, hStrictTarget.trans hStrict⟩
-
-end

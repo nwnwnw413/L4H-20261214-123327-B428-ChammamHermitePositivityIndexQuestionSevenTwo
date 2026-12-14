@@ -1,7 +1,6 @@
 -- trureturing-ref: 6eb5271714ba13bf6265c8c97df946d08674a97a
 import Target
 import D5.S3.Analytic.ChammamHermiteIndex
-import Lean.Elab.Tactic.Omega
 
 open Polynomial
 open scoped Nat
